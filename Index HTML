@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rivera Web Studio</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#projects">Projects</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <header class="hero">
+    <h1>Rivera Web Studio</h1>
+    <p>Simple, modern websites for small businesses.</p>
+    <a class="button" href="#contact">Get a free quote</a>
+  </header>
+
+  <h2 id="services">My Services</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Business websites</h3>
+      <p>A clean site that shows who you are and what you offer.</p>
+    </div>
+    <div class="card">
+      <h3>Landing pages</h3>
+      <p>One focused page that turns visitors into customers.</p>
+    </div>
+    <div class="card">
+      <h3>Mobile-friendly design</h3>
+      <p>Looks great on phones, tablets, and computers.</p>
+    </div>
+  </div>
+
+  <h2 id="projects">My Projects</h2>
+  <img class="project" src="https://picsum.photos/400/250" alt="Web project one">
+  <img class="project" src="https://picsum.photos/401/250" alt="Web project two">
+
+  <h2 id="about">About Me</h2>
+  <img class="profile" src="https://picsum.photos/200" alt="Placeholder photo">
+  <p class="about-text">Hi, I'm Jonny, the web developer behind Rivera Web Studio. I build simple, modern websites for small businesses — clean design, mobile-friendly layouts, and clear ways for customers to get in touch.</p>
+  <p class="about-text">My goal is to make getting online easy and stress-free, so you can focus on running your business.</p>
+
+  <h2 id="contact">Contact Me</h2>
+  <p>Message me on Facebook to get started.</p>
+  <a href="tel:+15555550123">Call me: (555) 555-0123</a>
+
+  <footer>
+    <p>&copy; 2026 Rivera Web Studio</p>
+  </footer>
+
+</body>
+</html>
